@@ -1,0 +1,7 @@
+name =input ("Enter The wrestler")
+
+if name =="Brock Lesner":
+    print("venkatesh its is my fav  wrestler")
+
+else:
+    print("venkatesh its is not my fav wrestler")
